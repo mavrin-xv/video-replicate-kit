@@ -1,0 +1,142 @@
+{
+  "_note": "EXAMPLE VALUES, not a standard. These are the built-in defaults of the scripts, written out so you can copy this file to your project as replicate-config.json, change what your own videos tell you to change (docs/build-your-own-canon.md), and pass it with --config. Keys that start with _ are ignored.",
+  "cuts": {
+    "hard": 0.3,
+    "soft_floor": 0.04,
+    "window_s": 0.4,
+    "peak_ratio": 5.0,
+    "median_floor": 0.004,
+    "min_shot_s": 0.25,
+    "proxy_width": 256
+  },
+  "sampling": {
+    "min_fps": 0.5,
+    "max_fps": 4.0,
+    "frame_budget": 900,
+    "width_vertical": 406,
+    "width_horizontal": 640,
+    "sheet_cols": 6,
+    "sheet_rows": 4,
+    "sheet_cell_width": 160
+  },
+  "palette": {
+    "colors": 6,
+    "merge_distance": 48,
+    "max_fps": 2.0
+  },
+  "audio": {
+    "onset_ratio": 2.0,
+    "onset_floor_db": -45.0,
+    "onset_min_gap_s": 0.12,
+    "silence_db": -45.0,
+    "beat_tolerance_s": 0.08
+  },
+  "diff": {
+    "width": 320,
+    "fps": 0,
+    "pass_mean": 0.8,
+    "pass_shot_min": 0.65,
+    "noise_shot_min": 0.45,
+    "shot_palette_max": 50,
+    "duration_tolerance_s": 0.1,
+    "worst_frames": 6,
+    "max_passes": 3
+  },
+  "compare": {
+    "relative": [
+      0.2,
+      0.4
+    ],
+    "share": [
+      0.08,
+      0.18
+    ],
+    "count": [
+      1,
+      2
+    ],
+    "loudness_db": [
+      1.5,
+      3.0
+    ],
+    "palette_distance": [
+      25,
+      50
+    ]
+  },
+  "routing": {
+    "types": {
+      "kinetic-type": {
+        "engine": "hyperframes",
+        "hint": "animated words and titles on a flat or simple background"
+      },
+      "ui-card": {
+        "engine": "hyperframes",
+        "hint": "app screens, cards, chat bubbles, browser frames"
+      },
+      "chart": {
+        "engine": "hyperframes",
+        "hint": "bars, lines, counters that grow"
+      },
+      "caption-reel": {
+        "engine": "remotion",
+        "hint": "word-timed captions over stills or clips, driven by a voice track"
+      },
+      "2d-motion": {
+        "engine": "remotion",
+        "hint": "shapes, icons and flat characters moving in 2D"
+      },
+      "3d-scene": {
+        "engine": "blender",
+        "hint": "a 3D room, diorama, cutaway or camera move through space"
+      },
+      "3d-product": {
+        "engine": "blender",
+        "hint": "one object turning, exploding or assembling in 3D"
+      },
+      "still-slideshow": {
+        "engine": "ffmpeg",
+        "hint": "full-screen stills with zoom, pan or crossfade"
+      },
+      "generated-footage": {
+        "engine": "manual",
+        "noise": true,
+        "hint": "a clip made by an image or video model: regenerate it, score it as noise"
+      },
+      "live-action": {
+        "engine": "manual",
+        "hint": "real people or camera footage: re-shoot or license it"
+      }
+    },
+    "engines": {
+      "hyperframes": {
+        "tool": "HyperFrames (HTML, CSS and JS rendered to video)",
+        "check": "npx",
+        "fallback": "remotion"
+      },
+      "remotion": {
+        "tool": "Remotion (React rendered to video)",
+        "check": "npx",
+        "fallback": "hyperframes"
+      },
+      "blender": {
+        "tool": "Blender, run headless with a Python scene script",
+        "check": "blender",
+        "fallback": "manual"
+      },
+      "ffmpeg": {
+        "tool": "ffmpeg filters (zoompan, xfade, overlay)",
+        "check": "ffmpeg",
+        "fallback": "remotion"
+      },
+      "manual": {
+        "tool": "outside this kit: the owner supplies or approves the clip",
+        "check": "",
+        "fallback": ""
+      }
+    }
+  },
+  "style": {
+    "range_pad": 0.25
+  }
+}

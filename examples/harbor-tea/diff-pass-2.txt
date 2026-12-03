@@ -1,0 +1,10 @@
+reference harbor-tea-ref.mp4  vs  rebuild-pass-2.mp4
+  size     ok    360x640 vs 360x640
+  fps      ok    30.0 vs 30.0
+  aspect   ok    0.562 vs 0.562
+  duration ok    6.000 s vs 6.000 s
+  mean SSIM 0.9824 over 180 frames (need 0.80)  ok
+  shot  1    0.00 -   2.00  SSIM 0.9798  need 0.65  ok   palette distance 6.0 (max 50)  ok
+  shot  2    2.00 -   3.50  SSIM 0.9833  need 0.65  ok   palette distance 10.2 (max 50)  ok
+  shot  3    3.50 -   6.00  SSIM 0.9839  need 0.65  ok   palette distance 5.9 (max 50)  ok
+PASS

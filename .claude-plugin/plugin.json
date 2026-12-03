@@ -1,0 +1,9 @@
+{
+  "name": "video-replicate-kit",
+  "description": "Agent skills that rebuild a short reference video as an editable project and prove the match with numbers: shot detection, frame sampling, palette and audio beat measurement, engine routing per shot, a frame-by-frame diff gate with a pass cap, and style tokens for making a new video in a measured style. Python standard library plus ffmpeg.",
+  "version": "0.1.0",
+  "author": {
+    "name": "video-replicate-kit contributors"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,285 @@
+{
+  "_note": "EXAMPLE VALUES, invented for the made-up shop Harbor Tea and measured from this kit's generated sample clips. Not a house style. Build your own with skills/style-copy/scripts/style_tokens.py (docs/build-your-own-canon.md, recipe 4).",
+  "_about": "Style tokens measured from reference videos. Ranges are evidence about a look, not a licence to reuse its footage, audio, logos, faces or script.",
+  "references": [
+    "harbor_a.mp4",
+    "harbor_b.mp4",
+    "harbor_c.mp4"
+  ],
+  "canvas": [
+    "360x640"
+  ],
+  "theme": [
+    "dark"
+  ],
+  "ranges": {
+    "cuts_per_min": {
+      "min": 16.0,
+      "max": 24.0,
+      "seen": [
+        20.0,
+        20.0
+      ]
+    },
+    "median_shot_s": {
+      "min": 1.6,
+      "max": 2.4,
+      "seen": [
+        2.0,
+        2.0
+      ]
+    },
+    "avg_shot_s": {
+      "min": 1.6,
+      "max": 2.4,
+      "seen": [
+        2.0,
+        2.0
+      ]
+    },
+    "brightness": {
+      "min": 0.063,
+      "max": 0.235,
+      "seen": [
+        0.143,
+        0.155
+      ]
+    },
+    "saturation": {
+      "min": 0.631,
+      "max": 0.797,
+      "seen": [
+        0.711,
+        0.717
+      ]
+    },
+    "contrast": {
+      "min": 0.031,
+      "max": 0.195,
+      "seen": [
+        0.111,
+        0.115
+      ]
+    },
+    "lufs": {
+      "min": -20.9,
+      "max": -17.9,
+      "seen": [
+        -19.4,
+        -19.4
+      ]
+    },
+    "silence_share": {
+      "min": 0.76,
+      "max": 0.92,
+      "seen": [
+        0.84,
+        0.84
+      ]
+    },
+    "onsets_per_min": {
+      "min": 88.0,
+      "max": 132.0,
+      "seen": [
+        110.0,
+        110.0
+      ]
+    },
+    "cuts_on_beat": {
+      "min": 0.92,
+      "max": 1.08,
+      "seen": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "palettes": [
+    [
+      {
+        "hex": "#162a48",
+        "rgb": [
+          22,
+          42,
+          72
+        ],
+        "share": 0.645
+      },
+      {
+        "hex": "#0a122a",
+        "rgb": [
+          10,
+          18,
+          42
+        ],
+        "share": 0.311
+      },
+      {
+        "hex": "#fba210",
+        "rgb": [
+          251,
+          162,
+          16
+        ],
+        "share": 0.018
+      },
+      {
+        "hex": "#e9c165",
+        "rgb": [
+          233,
+          193,
+          101
+        ],
+        "share": 0.01
+      },
+      {
+        "hex": "#8a7b5b",
+        "rgb": [
+          138,
+          123,
+          91
+        ],
+        "share": 0.003
+      },
+      {
+        "hex": "#4c371c",
+        "rgb": [
+          76,
+          55,
+          28
+        ],
+        "share": 0.003
+      }
+    ],
+    [
+      {
+        "hex": "#182d4b",
+        "rgb": [
+          24,
+          45,
+          75
+        ],
+        "share": 0.646
+      },
+      {
+        "hex": "#0a122a",
+        "rgb": [
+          10,
+          18,
+          42
+        ],
+        "share": 0.313
+      },
+      {
+        "hex": "#faa210",
+        "rgb": [
+          250,
+          162,
+          16
+        ],
+        "share": 0.016
+      },
+      {
+        "hex": "#e7c066",
+        "rgb": [
+          231,
+          192,
+          102
+        ],
+        "share": 0.012
+      },
+      {
+        "hex": "#b19a62",
+        "rgb": [
+          177,
+          154,
+          98
+        ],
+        "share": 0.003
+      },
+      {
+        "hex": "#7d6230",
+        "rgb": [
+          125,
+          98,
+          48
+        ],
+        "share": 0.002
+      }
+    ],
+    [
+      {
+        "hex": "#12213c",
+        "rgb": [
+          18,
+          33,
+          60
+        ],
+        "share": 0.956
+      },
+      {
+        "hex": "#fba210",
+        "rgb": [
+          251,
+          162,
+          16
+        ],
+        "share": 0.02
+      },
+      {
+        "hex": "#e8c064",
+        "rgb": [
+          232,
+          192,
+          100
+        ],
+        "share": 0.008
+      },
+      {
+        "hex": "#8b7a5a",
+        "rgb": [
+          139,
+          122,
+          90
+        ],
+        "share": 0.003
+      },
+      {
+        "hex": "#4e371c",
+        "rgb": [
+          78,
+          55,
+          28
+        ],
+        "share": 0.003
+      },
+      {
+        "hex": "#825414",
+        "rgb": [
+          130,
+          84,
+          20
+        ],
+        "share": 0.003
+      }
+    ]
+  ],
+  "palette_max_distance": 25.6,
+  "by_eye": {
+    "typography": "grotesque sans, heavy weight, sentence case, cap height about 0.045 of frame height",
+    "captions": "none; one title line per shot, no word highlights",
+    "text_position": "title centred, centre y at 0.18 of frame height, side margins 0.08 of frame width",
+    "transitions": "hard cuts only, each on a beep",
+    "motion": "one square per shot slides left to right at constant speed, about 0.2 of frame width per second",
+    "layout": "single focus element on a flat background, nothing in the lower fifth",
+    "image_treatment": "flat vector, no grain, no gradients, no outlines",
+    "voice_and_music": "no voice; a short click every half second"
+  },
+  "do_not_copy": [
+    "footage",
+    "audio and music",
+    "logos and brand marks",
+    "faces and voices",
+    "script and on-screen wording"
+  ]
+}

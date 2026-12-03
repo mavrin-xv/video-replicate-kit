@@ -1,0 +1,16 @@
+row                   reference           ours     delta  verdict
+duration                    6.0            6.0       0.0  match
+shots                         3              3         0  match
+cuts_per_min               20.0           20.0       0.0  match
+avg_shot_s                  2.0            2.0       0.0  match
+median_shot_s               2.0            2.0       0.0  match
+cuts_first_3s                 1              1         0  match
+brightness                  0.3          0.302     0.002  match
+saturation                0.688          0.648      0.04  match
+contrast                  0.277          0.262     0.015  match
+palette               6 colours      6 colours       7.0  match
+lufs                      -19.4          -19.4       0.0  match
+silence_share              0.84           0.84       0.0  match
+onsets_per_min            110.0          110.0       0.0  match
+cuts_on_beat                1.0            1.0       0.0  match
+PASS

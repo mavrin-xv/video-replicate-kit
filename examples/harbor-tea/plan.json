@@ -1,0 +1,42 @@
+{
+  "source": "harbor-tea-ref.mp4",
+  "canvas": {
+    "width": 360,
+    "height": 640,
+    "fps": 30.0,
+    "duration": 6.0,
+    "frames": 180
+  },
+  "shots": [
+    {
+      "i": 1,
+      "start": 0.0,
+      "end": 2.0,
+      "frames": 60,
+      "type": "2d-motion",
+      "engine": "remotion",
+      "noise": false,
+      "notes": "orange square slides right on navy"
+    },
+    {
+      "i": 2,
+      "start": 2.0,
+      "end": 3.5,
+      "frames": 45,
+      "type": "still-slideshow",
+      "engine": "ffmpeg",
+      "noise": false,
+      "notes": "white square on light blue, slow drift"
+    },
+    {
+      "i": 3,
+      "start": 3.5,
+      "end": 6.0,
+      "frames": 75,
+      "type": "2d-motion",
+      "engine": "remotion",
+      "noise": false,
+      "notes": "gold square slides right on wine"
+    }
+  ]
+}
